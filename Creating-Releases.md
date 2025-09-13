@@ -1,4 +1,3 @@
-# Creating a Release
 
 There are a few steps towards creating a new release, in part because the project spans several linked repositories.
 

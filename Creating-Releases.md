@@ -46,6 +46,12 @@ Edit and clean up, for example multiple commits for translations updates.
 
 Upload these on https://github.com/OpenChemistry/avogadrolibs/releases and https://github.com/OpenChemistry/avogadroapp/releases
 
+## Update Website
+
+Bump the version numbers at https://github.com/avogadro/two.avogadro.cc/ for the new release and add the release notes:
+- `source/install/versions/v1101.md`
+- `source/install/versions/avogadro2.md`
+
 ## Post Release Notes
 
 Post the release announcement on https://discuss.avogadro.cc/

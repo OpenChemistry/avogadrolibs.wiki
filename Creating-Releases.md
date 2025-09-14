@@ -42,6 +42,7 @@ Edit and clean up, for example multiple commits for translations updates.
 
 - The signed Windows release should be available through [SignPath](https://about.signpath.io/)
 - The signed Mac releases should be available through the appropriate actions https://github.com/OpenChemistry/avogadrolibs/actions
+   - e.g., there will be a build associated with the tag
 
 Upload these on https://github.com/OpenChemistry/avogadrolibs/releases and https://github.com/OpenChemistry/avogadroapp/releases
 

@@ -16,7 +16,7 @@ Save the markdown - you'll want this in a few places (e.g., the releases, the we
 
 - create pull requests to bump the version number
     - avogadrolibs - edit SECURITY.md and CMakeLists.txt
-    - avogadroapp - also edit `[metainfo/org.openchemistry.Avogadro2.metainfo.xml`
+    - avogadroapp - also edit `avogadro/metainfo/org.openchemistry.Avogadro2.metainfo.xml`
         - add some brief release highlights
 
 ## Tagging a Release
@@ -28,7 +28,7 @@ export version=1.101.0 # or whatever release you're creating
 
 # in openchemistry repository
 # tag each sub-repository
-for dir in avogadrolibs avogadroapp crystals molecules fragments avogadro-i18n avogadrogenerators avogadrodata; do 
+for dir in avogadrolibs avogadroapp crystals molecules fragments avogadro-i18n avogenerators avogadrodata; do 
   (cd $dir;
   git pull origin
   git tag -s $version -m "Avogadro $version release"
@@ -37,7 +37,7 @@ for dir in avogadrolibs avogadroapp crystals molecules fragments avogadro-i18n a
 done
 
 # now push a tag to openchemistry with the tagged sub repositories
-git tag -s $version -m “Avogadro $version release”
+git tag -s $version -m "Avogadro $version release"
 git push origin $version
 ```
 

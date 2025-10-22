@@ -1,11 +1,23 @@
 
 There are a few steps towards creating a new release, in part because the project spans several linked repositories.
 
+## Update Release Notes
+
+Go to https://github.com/OpenChemistry/avogadrolibs/releases
+
+You should be able to edit the release notes. In some cases, you'll want to pull in changes tagged in other repositories, e.g.
+https://github.com/OpenChemistry/avogadroapp/releases
+
+Edit and clean up, for example multiple commits for translations updates.
+
+Save the markdown - you'll want this in a few places (e.g., the releases, the website, the forum, etc.)
+
 ## Updating repositories
 
 - create pull requests to bump the version number
     - avogadrolibs - edit SECURITY.md and CMakeLists.txt
-    - avogadroapp - same
+    - avogadroapp - also edit `[metainfo/org.openchemistry.Avogadro2.metainfo.xml`
+        - add some brief release highlights
 
 ## Tagging a Release
 
@@ -29,20 +41,12 @@ git tag -s $version -m “Avogadro $version release”
 git push origin $version
 ```
 
-## Update Release Notes
-
-Go to https://github.com/OpenChemistry/avogadrolibs/releases
-
-You should be able to edit the release notes. In some cases, you'll want to pull in changes tagged in other repositories, e.g.
-https://github.com/OpenChemistry/avogadroapp/releases
-
-Edit and clean up, for example multiple commits for translations updates.
-
 ## Grab Release Binaries
 
 - The signed Windows release should be available through [SignPath](https://about.signpath.io/)
 - The signed Mac releases should be available through the appropriate actions https://github.com/OpenChemistry/avogadrolibs/actions
    - e.g., there will be a build associated with the tag
+- There should be an unsigned Windows MSIX through the action to upload to the Microsoft Store for signing
 
 Upload these on https://github.com/OpenChemistry/avogadrolibs/releases and https://github.com/OpenChemistry/avogadroapp/releases
 

@@ -14,6 +14,8 @@ Save the markdown - you'll want this in a few places (e.g., the releases, the we
 
 ## Updating repositories
 
+- update avogadro-i18n
+    - make sure `sync-translations` is run: https://github.com/OpenChemistry/avogadro-i18n/actions/workflows/sync-translations.yml
 - create pull requests to bump the version number
     - avogadrolibs - edit SECURITY.md and CMakeLists.txt
     - avogadroapp - also edit `avogadro/metainfo/org.openchemistry.Avogadro2.metainfo.xml`
@@ -24,7 +26,7 @@ Save the markdown - you'll want this in a few places (e.g., the releases, the we
 In most cases, the build scripts are set to create release binaries once a release is tagged.
 
 ```shell
-export version=1.101.0 # or whatever release you're creating
+export version=1.103.0 # or whatever release you're creating
 
 # in openchemistry repository
 # tag each sub-repository
@@ -53,6 +55,7 @@ Upload these on https://github.com/OpenChemistry/avogadrolibs/releases and https
 ## Update Website
 
 Bump the version numbers at https://github.com/avogadro/two.avogadro.cc/ for the new release and add the release notes:
+- `source/config.py`
 - `source/install/versions/v1101.md`
 - `source/install/versions/avogadro2.md`
 

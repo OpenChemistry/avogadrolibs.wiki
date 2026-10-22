@@ -12,8 +12,21 @@ Edit and clean up, for example multiple commits for translations updates.
 
 Save the markdown - you'll want this in a few places (e.g., the releases, the website, the forum, etc.)
 
+## Updating translations
+
+Weblate submits translations in batches to pull requests. (It uses an internal Git repository.) To make sure you have *all* the translation updates, you need to lock, commit and push the Weblate translations to GitHub, e.g.
+
+```
+pip install wlc
+# put your API key in ~/.config/weblate, or pass --key
+wlc --url https://hosted.weblate.org/api/ lock   <project>
+wlc --url https://hosted.weblate.org/api/ commit <project>
+wlc --url https://hosted.weblate.org/api/ push   <project>
+```
+
 ## Updating repositories
 
+- merge any final translations from Weblate
 - update avogadro-i18n
     - make sure `sync-translations` is run: https://github.com/OpenChemistry/avogadro-i18n/actions/workflows/sync-translations.yml
 - create pull requests to bump the version number
@@ -26,7 +39,7 @@ Save the markdown - you'll want this in a few places (e.g., the releases, the we
 In most cases, the build scripts are set to create release binaries once a release is tagged.
 
 ```shell
-export version=1.103.0 # or whatever release you're creating
+export version=2.1.0 # or whatever release you're creating
 
 # in openchemistry repository
 # tag each sub-repository
@@ -53,6 +66,8 @@ git push origin $version
 Upload these on https://github.com/OpenChemistry/avogadrolibs/releases and https://github.com/OpenChemistry/avogadroapp/releases
 
 ## Update Website
+
+Some of this should now be automated, but important things to check:
 
 Bump the version numbers at https://github.com/avogadro/two.avogadro.cc/ for the new release and add the release notes:
 - `source/config.py`
